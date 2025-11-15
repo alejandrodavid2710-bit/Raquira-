@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ráquira Artesanías</title>
+
+    <!-- ESTILOS GENERALES -->
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #fffaf3;
+        }
+
+        header {
+            background: #4d2d1c;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav {
+            background: #b94b2d;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fffaf3;
+            padding: 14px;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #fffaf3;
+        }
+
+        section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #b94b2d;
+        }
+
+        /* GALERÍA DE PRODUCTOS */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 30px;
+            justify-items: center;
+        }
+
+        .galeria img {
+            width: 260px;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.07);
+        }
+
+        .nombre-imagen {
+            font-size: 20px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* FORMULARIO */
+        form {
+            max-width: 420px;
+            margin: auto;
+            background: #fff7f7;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 12px;
+            border-radius: 8px;
+            border: 1px solid gray;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 12px;
+            border: none;
+            background: #b94b2d;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+
+        button:hover {
+            background: #b94b2d;
+        }
+
+        #mensaje-final {
+            display: none;
+            margin-top: 25px;
+            font-size: 20px;
+            font-weight: bold;
+            color: rgb(90, 97, 90);
+        }
+
+        footer {
+            background: #4d2d1c;
+            background: ;
+            color: #b94b2d;
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+        /* -----------------------
+   BOTÓN DE MODO OSCURO
+----------------------- */
+.dark-toggle {
+    position: fixed;
+    top: 10px;      /* Ajusta la distancia desde arriba */
+    right: 10px;    /* Ajusta la distancia desde la derecha */
+    width: 75px;
+    height: 35px;
+    background: #3b3b3b;
+    border-radius: 20px;
+    border: 2px solid #555;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    font-size: 18px;
+    color: #ffd000;
+    cursor: pointer;
+    z-index: 9999;  /* Mantiene el botón arriba de todo */
+}
+
+
+
+
+
+/* -----------------------
+    MODO OSCURO
+----------------------- */
+.dark-mode {
+    background-color: #111 !important;
+    color: #f0f0f0 !important;
+}
+
+.dark-mode header {
+    background-color: #222 !important;
+}
+
+.dark-mode nav {
+    background-color: #333 !important;
+}
+
+.dark-mode nav a {
+    color: #f0f0f0 !important;
+}
+
+.dark-mode .galeria div {
+    background: #333 !important;
+    border-color: #555 !important;
+}
+
+.dark-mode .nombre-imagen {
+    color: #f0f0f0 !important;
+}
+
+
+    </style>
+</head>
+
+<body>
+
+<button id="darkModeBtn" class="dark-toggle">
+    ☀️ <span style="margin-left: 5px;">🌙</span>
+</button>
+
+
+    
+    <header>Ráquira Artesanías</header>
+
+    <nav>
+        <a href="#productos">Productos</a>
+        <a href="#imagenes">Imágenes</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+<!-- Artesanos Trabajando -->
+ <section id="Artesanos trabajando">
+
+    <img src="img/Artesanos trabajando.jpeg" alt="">
+</section>
+
+
+    <!-- SECCIÓN PRODUCTOS -->
+    <section id="productos">
+        <h2>Nuestros Productos</h2>
+
+        <div class="galeria">
+
+            <div>
+                <img src="img/Portavelas decorados.jpeg">
+                <p class="nombre-imagen">Portavelas decorados</p>
+            </div>
+
+            <div>
+                <img src="img/Joyeros artesanos.jpeg">
+                <p class="nombre-imagen">Joyeros artesanos</p>
+            </div>
+
+            <div>
+                <img src="img/Floreros y Jarrones.jpeg">
+                <p class="nombre-imagen">Floreros y Jarrones</p>
+            </div>
+
+            <div>
+                <img src="img/Decoraciones para el hogar.jpeg">
+                <p class="nombre-imagen">Decoraciones para el hogar</p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- GALERÍA EXTRA (las que pediste agregar debajo de productos) -->
+    <section id="imagenes">
+        <h2>Productos Nuevos</h2>
+
+        <div class="galeria">
+
+            <div>
+                <img src="img/Decoracion de Mesa.jpeg">
+                <p class="nombre-imagen">Decoracion de Mesa</p>
+            </div>
+
+            <div>
+                <img src="img/Pines para la Nevera .jpeg">
+                <p class="nombre-imagen">Pines para la Nevera</p>
+            </div>
+
+            <div>
+                <img src="img/Decoraciones para la Mesa de Noche.jpeg">
+                <p class="nombre-imagen">Decoraciones para la Mesa de Noche</p>
+            </div>
+
+            <div>
+                <img src="img/Decoraciones para exteriores .jpeg">
+                <p class="nombre-imagen">Decoraciones para exteriores</p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section id="contacto">
+    <h2>Contacto</h2>
+
+    <form id="formulario">
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="email" id="email" placeholder="Correo electrónico" required>
+        <input type="tel" id="telefono" placeholder="Teléfono" required>
+        <textarea id="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <div id="mensaje-final" style="display:none;">
+        Gracias por enviar tu información.<br><br>
+        <a href="docs/La independencia y el barro encantado.pdf" download>
+            Descargar documento PDF
+        </a>
+    </div>
+
+</section>
+
+
+
+    <footer>
+        © 2025 Artesanías de Ráquira – Todos los derechos reservados.
+    </footer>
+   
+<!-- SCRIPT DEL MODO OSCURO -->
+<script>
+const darkBtn = document.getElementById("darkModeBtn");
+
+darkBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        darkBtn.textContent = "🌞 Modo claro";
+    } else {
+        darkBtn.textContent = "🌙 Modo oscuro";
+    }
+});
+</script>
+
+<!-- SCRIPT DEL FORMULARIO -->
+<script>
+const form = document.getElementById("formulario");
+const final = document.getElementById("mensaje-final");
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    form.style.display = "none";
+    final.style.display = "block";
+});
+</script>
+
+
+
+
+    
+</body>
+</html>
